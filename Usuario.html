@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+       <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario - Herrera Sports</title>
+    <meta name="description" content="Herrera Sports es una página deportiva de inventario.">
+    <meta name="keywords" content="deportes, inventario, herrera sports">
+    <meta name="author" content="Diego Alejandro Herrera Puentes">
+    <link rel="stylesheet" href="css/default.css" type="text/css">
+    <link rel="shortcut icon" href="img/icon.png" type="img/png" sizes="16x16">
+    </head>
+    <body>
+        <header>
+            <img class="logo" src="img/logo.png" alt="Inicio">
+            <h1>Bienvenido a Herrera Sports</h1>
+            <p class="subtitle">Tu tienda deportiva de confianza</p>
+            <label for="menu-toggle" class="menu-label">
+                <i class="menu fa-solid fa-bars"></i>
+            </label>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <nav class="nav-menu">
+                <label for="menu-toggle" class="menu-close">&times;</label>
+                <a href="Index.html">Inicio</a>
+                <a href="registro de producto.html">Registro de Producto</a>
+                <a href="registro.html">Registro de Usuario</a>
+                <a href="Tabla de producto.html">Tabla de productos</a>
+                <a href="Usuario.html">usuarios registrados</a>
+            </nav>
+        </header>
+        <main>
+            <table border="1">
+                <tr>
+                    <th>Usuarios</th>
+                    <th>Cargo</th>
+                    <th>Eliminar</th>
+                    <th>Editar</th>
+                </tr>
+                <tr>
+                    <td id="usuario-1">Juan Carlos</td>
+                    <td>Administrador</td>
+                    <td><button name="eliminar-1">Eliminar</button></td>
+                    <td><button name="editar-1">Editar</button></td>
+                </tr>
+                <tr>
+                    <td id="usuario-2">Elena houston</td>
+                    <td>Jefe de Ventas</td>
+                    <td><button name="eliminar-2">Eliminar</button></td>
+                    <td><button name="editar-2">Editar</button></td>
+                </tr>
+                <tr>
+                    <td id="usuario-3">Mauricio Velazquez</td>
+                    <td>Vendedor</td>
+                    <td><button name="eliminar-3">Eliminar</button></td>
+                    <td><button name="editar-3">Editar</button></td>
+                </tr>
+                <tr>
+                    <td id="usuario-4">Carlos Cano</td>
+                    <td>Marketing</td>
+                    <td><button name="eliminar-4">Eliminar</button></td>
+                    <td><button name="editar-4">Editar</button></td>
+                </tr>
+            </table>
+            <button class="btn-agregar">Agregar</button>
+        </main>
+        <footer>
+            <small>Herrera Sports &copy; 2026 Creada Por Diego Alejandro Herrera</small>
+        </footer>
+    </body>

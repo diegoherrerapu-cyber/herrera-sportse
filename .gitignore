@@ -1,0 +1,16 @@
+target/
+.idea/
+*.iml
+*.jar
+*.war
+*.ear
+*.class
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/
+bin/

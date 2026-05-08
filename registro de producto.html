@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registro de Producto - Herrera Sports</title>
+        <meta name="description" content="Herrera Sports es una página deportiva de inventario.">
+        <meta name="keywords" content="deportes, inventario, herrera sports">
+        <meta name="author" content="Diego Alejandro Herrera Puentes">
+        <link rel="stylesheet" href="css/default.css" type="text/css">
+        <link rel="shortcut icon" href="img/icon.png" type="img/png" sizes="16x16">
+    </head>
+    <body>
+        <header>
+            <img class="logo" src="img/logo.png" alt="Inicio">
+            <h1>Bienvenido a Herrera Sports</h1>
+            <p class="subtitle">Tu tienda deportiva de confianza</p>
+            <label for="menu-toggle" class="menu-label">
+                <i class="menu fa-solid fa-bars"></i>
+            </label>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <nav class="nav-menu">
+                <label for="menu-toggle" class="menu-close">&times;</label>
+                <a href="Index.html">Inicio</a>
+                <a href="registro de producto.html">Registro de Producto</a>
+                <a href="registro.html">Registro de Usuario</a>
+                <a href="Tabla de producto.html">Tabla de productos</a>
+                <a href="Usuario.html">Usuarios registrados</a>
+            </nav>
+        </header>
+        <main>
+            <form class="form-registro" method="post" action="">
+                <h2>Registro de producto</h2>
+                <label for="nombre-producto">nombre del producto</label>
+                <input id="nombre-producto" name="nombre" class="input-registro" type="text" placeholder="" maxlength="50" minlength="2" title="escribe el nombre del producto" required>
+                <label for="stock-producto">stock</label>
+                <input id="stock-producto" name="stock" class="input-registro" type="number" placeholder="" min="0" max="9999" title="escribe el stock" required>
+                <label for="precio-producto">precio</label>
+                <input id="precio-producto" name="precio" class="input-registro" type="number" placeholder="" min="0" step="0.01" title="escribe el precio" required>
+                <label for="categoria-producto">categoria</label>
+                <input id="categoria-producto" name="categoria" class="input-registro" type="text" placeholder="" maxlength="50" minlength="2" title="escribe la categoría" required>
+                <input class="btn-registro" type="submit" name="Agregar" value="Agregar">
+            </form>
+        </main>
+        <footer>
+            <small>Herrera Sports &copy; 2026 Creada Por Diego Alejandro Herrera </small>
+        </footer>
+    </body>
+</html>
