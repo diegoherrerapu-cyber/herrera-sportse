@@ -1,0 +1,333 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #000;
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+header{
+    background: #000;
+    border-bottom: 2px solid blueviolet;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 50px;
+    height: 50px;
+}
+
+header h1{
+    color: #fff;
+    font-size: 24px;
+    flex: 1;
+    text-align: center;
+}
+
+header p{
+    display: none;
+}
+
+.menu-label{
+    cursor: pointer;
+    font-size: 24px;
+    color: #fff;
+    z-index: 10;
+}
+
+.menu{
+    width: 25px;
+    height: 3px;
+    background: #fff;
+    position: relative;
+}
+
+.menu::before,
+.menu::after{
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 3px;
+    background: #fff;
+    left: 0;
+}
+
+.menu::before{
+    top: -8px;
+}
+
+.menu::after{
+    bottom: -8px;
+}
+
+.menu-toggle{
+    display: none;
+}
+
+.menu-toggle:checked ~ .nav-menu{
+    display: block;
+}
+
+.nav-menu{
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100%;
+    background: #1a1a1a;
+    padding: 20px;
+    z-index: 9;
+}
+
+.menu-close{
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+    display: block;
+}
+
+.nav-menu a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    font-size: 14px;
+}
+
+.nav-menu a:hover{
+    color: blueviolet;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    min-height: 500px;
+}
+
+.form-login{
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid blueviolet;
+    padding: 30px;
+    background: #1a1a1a;
+    border-radius: 10px;
+}
+
+.form-login h2{
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-login label{
+    display: block;
+    color: #fff;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.input-login{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid blueviolet;
+    border-radius: 5px;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+}
+
+.input-login:focus{
+    outline: none;
+    border: 2px solid blueviolet;
+}
+
+.btn-login{
+    width: 100%;
+    padding: 10px;
+    background: blueviolet;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-login:hover{
+    background: #8a2be2;
+}
+
+.register-link{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #ccc;
+}
+
+.register-link a{
+    color: blueviolet;
+    text-decoration: none;
+}
+
+.register-link a:hover{
+    text-decoration: underline;
+}
+
+.form-registro{
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid blueviolet;
+    padding: 30px;
+    background: #1a1a1a;
+    border-radius: 10px;
+}
+
+.form-registro h2{
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-registro label{
+    display: block;
+    color: #fff;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.input-registro{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid blueviolet;
+    border-radius: 5px;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+}
+
+.input-registro:focus{
+    outline: none;
+    border: 2px solid blueviolet;
+}
+
+.btn-registro{
+    width: 100%;
+    padding: 10px;
+    background: blueviolet;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-registro:hover{
+    background: #8a2be2;
+}
+
+table{
+    width: 90%;
+    max-width: 900px;
+    border-collapse: collapse;
+    margin: 20px auto;
+    border: 1px solid blueviolet;
+}
+
+table th{
+    background: blueviolet;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+table td{
+    padding: 12px;
+    border: 1px solid blueviolet;
+    color: #fff;
+    font-size: 14px;
+}
+
+table tr:nth-child(even){
+    background: #1a1a1a;
+}
+
+table tr:nth-child(odd){
+    background: #0a0a0a;
+}
+
+table button{
+    padding: 6px 12px;
+    background: blueviolet;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    margin: 2px;
+}
+
+table button:hover{
+    background: #8a2be2;
+}
+
+table input[type="number"],
+table input[type="checkbox"]{
+    cursor: pointer;
+}
+
+.btn-agregar{
+    padding: 10px 30px;
+    background: blueviolet;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.btn-agregar:hover{
+    background: #8a2be2;
+}
+
+footer{
+    background: #000;
+    border-top: 2px solid blueviolet;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    font-size: 12px;
+}
+
+footer small{
+    color: #ccc;
+}
+
+footer a{
+    color: #fff;
+    text-decoration: none;
+}
+
+
+
+
+
+

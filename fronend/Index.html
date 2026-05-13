@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Inicio - Herrera Sports</title>
+        <meta name="description" content="Herrera Sports es una página deportiva de inventario.">
+        <meta name="keywords" content="deportes, inventario, herrera sports">
+        <meta name="author" content="Diego Alejandro Herrera Puentes">
+        <link rel="stylesheet" href="css/default.css" type="text/css">
+        <link rel="shortcut icon" href="img/icon.png" type="img/png" sizes="16x16">
+        <script src="js/index.js"></script>
+    </head>
+    <body>
+        <header>
+            <img class="logo" src="img/logo.png" alt="Inicio">
+            <h1>Bienvenido a Herrera Sports</h1>
+            <p class="subtitle">Tu tienda deportiva de confianza</p>
+        </header>
+        <main>
+            <form class="form-login" id="form-login" onsubmit="manejarLogin(event)">
+                <h2>Iniciar Sesión</h2>
+                <label for="email-login">Email</label>
+                <input id="email-login" name="correo" class="input-login" type="email" placeholder="" maxlength="50" minlength="4" title="escribe tu email" required>
+                <label for="password-login">Contraseña</label>
+                <input id="password-login" name="password" class="input-login" type="password" placeholder="" maxlength="25" minlength="4" title="escribe tu contraseña" required>
+                <button type="submit" class="btn-login">Ingresar</button>
+                <p class="register-link">¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+                <p id="mensaje-login" style="display:none;"></p>
+            </form>
+        </main>
+        
+        <footer>
+            <small>Herrera Sports &copy; 2026 Creada Por Diego Alejandro Herrera</small>
+        </footer>
+    </body>
+</html>

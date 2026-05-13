@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registro de Usuario - Herrera Sports</title>
+        <meta name="description" content="Herrera Sports es una página deportiva de inventario.">
+        <meta name="keywords" content="deportes, inventario, herrera sports">
+        <meta name="author" content="Diego Alejandro Herrera Puentes">
+        <link rel="stylesheet" href="css/default.css" type="text/css">
+        <link rel="shortcut icon" href="img/icon.png" type="img/png" sizes="16x16">
+        <script src="js/registro.js"></script>
+    </head>
+    <body>
+        <header>
+            <img class="logo" src="img/logo.png" alt="Inicio">
+            <h1>Bienvenido a Herrera Sports</h1>
+            <p class="subtitle">Tu tienda deportiva de confianza</p>
+        </header>
+        <main>
+            <form class="form-registro" id="form-registro" onsubmit="manejarRegistroUsuario(event)">
+                <h2>Registrarse</h2>
+                <label for="nombre-registro">Nombre Completo</label>
+                <input id="nombre-registro" name="nombre" class="input-registro" type="text" placeholder="Nombre Completo" maxlength="50" minlength="4" title="escribe tu nombre completo" required>
+                <label for="email-registro">Email</label>
+                <input id="email-registro" name="correo" class="input-registro" type="email" placeholder="email" maxlength="50" minlength="4" title="escribe tu email" required>
+                <label for="edad-registro">Edad</label>
+                <input id="edad-registro" name="edad" class="input-registro" type="number" placeholder="edad" min="1" max="120" title="escribe tu edad" required>
+                <label for="password-registro">Contraseña</label>
+                <input id="password-registro" name="password" class="input-registro" type="password" placeholder="Contraseña" maxlength="25" minlength="8" title="escribe tu contraseña" required>
+                <input class="btn-registro" type="submit" name="Registrar" value="Registrar">
+                <p class="register-link">¿Ya tienes cuenta? <a href="index.html">Inicia sesión aquí</a></p>
+                <p id="mensaje-registro" style="display:none;"></p>
+            </form>
+        </main>
+        <footer>
+            <small>Herrera Sports &copy; 2026 Creada Por Diego Alejandro Herrera</small>
+        </footer>
+    </body>
+</html>
